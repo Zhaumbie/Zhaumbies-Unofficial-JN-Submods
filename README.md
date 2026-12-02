@@ -12,7 +12,8 @@ This is the public compilation of all my unofficial submods (and their repos) fo
 - **Unannounced:** a major dialogue overhaul system in development since January... stay tuned!
 
 ## Features, Added
-- **[Custom Holiday—JNiversary](https://github.com/Zhaumbie/JNiversary-for-Just-Natsuki):** A new heartfelt holiday event celebrating the day you met Natsuki (7–10 minutes)
+- **[Custom Classrooms](https://github.com/Zhaumbie/Custom-Classrooms-for-Just-Natsuki):** literally gift her classroom reskins; no more micromanaging assets to change the room's look!
+- **[Custom Holiday—JNiversary](https://github.com/Zhaumbie/JNiversary-for-Just-Natsuki):** a new heartfelt holiday event celebrating the day you met Natsuki (7–10 minutes)
 - **[Ichi](https://github.com/Zhaumbie/Ichi-for-Just-Natsuki):** UNO-inspired card minigame with multiple game modes and competitive, reactive banter galore
 
 ## Features, Improved
@@ -28,6 +29,7 @@ This is the public compilation of all my unofficial submods (and their repos) fo
 ___
 ## Latest Updates
 
+- 2026-11-29: Custom Classrooms v1
 - 2026-11-24: Fix Special Characters v1
 - 2026-11-10: JNiversary v1
 - 2026-07-31: Ichi v1.3 – Even Better Banter
