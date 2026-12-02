@@ -6,7 +6,7 @@ This is the public compilation of all my unofficial submods (and their repos) fo
 > Always always [always back up your persistent file](https://github.com/Just-Natsuki-Team/NatsukiModDev/wiki/04:-FAQ#can-i-back-up-my-save-data--how-do-i-find-my-persistent), and don't bother the JN Team for submod tech support—bother me!
 
 ## Major Submods
-- **[Post-Game Content (BETA)](https://github.com/Zhaumbie/Post-Game-Content-for-Just-Natsuki):** a new post-game featuring new locations, living conversations with Natsuki, and much more... stay tuned
+- **Post-Game Content (BETA):** a new post-game featuring new locations, living conversations with Natsuki, and much more... stay tuned
 - **[No More Amnesia](https://github.com/Zhaumbie/No-More-Amnesia-for-Just-Natsuki):** huge continuity memory upgrades to build a better, stronger relationship with Natsuki going forwards
 - **Unannounced:** a major idle/habit overhaul system in development since September... stay tuned!
 - **Unannounced:** a major dialogue overhaul system in development since January... stay tuned!
