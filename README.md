@@ -11,7 +11,7 @@ This is the public compilation of all my unofficial submods (and their repos) fo
 
 ## Major Submods
 - **Post-Game Content (BETA):** a new post-game featuring new locations, living conversations with Natsuki, and much more... stay tuned
-- **[No More Amnesia](https://github.com/Zhaumbie/No-More-Amnesia-for-Just-Natsuki):** huge continuity memory upgrades to build a better, stronger relationship with Natsuki going forwards
+- **[No More Amnesia](https://github.com/Zhaumbie/No-More-Amnesia-for-Just-Natsuki):** memory continuity upgrades building a better, stronger relationship with Natsuki
 - **Unannounced:** a major idle/habit overhaul system in development since September... stay tuned!
 - **Unannounced:** a major dialogue overhaul system in development since January... stay tuned!
 
