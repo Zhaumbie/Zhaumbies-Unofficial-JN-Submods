@@ -15,12 +15,10 @@ This is the public compilation of all my unofficial submods (and their repos) fo
 - **Unannounced:** a major idle/habit overhaul system in development since September... stay tuned!
 - **Unannounced:** a major dialogue overhaul system in development since January... stay tuned!
 
-## Features, Added
-- **[Custom Classrooms](https://github.com/Zhaumbie/Custom-Classrooms-for-Just-Natsuki):** literally gift her classroom reskins! no more micromanaging assets to change the room
+## Expanded Features
+- **[Custom Classrooms](https://github.com/Zhaumbie/Custom-Classrooms-for-Just-Natsuki):** literally gift her classroom reskins! no more micromanaging assets to change her room
 - **[Custom Holiday—JNiversary](https://github.com/Zhaumbie/JNiversary-for-Just-Natsuki):** a new heartfelt holiday celebrating the day you met Natsuki (7–10 minutes)
 - **[Ichi](https://github.com/Zhaumbie/Ichi-for-Just-Natsuki):** UNO-inspired card minigame with multiple game modes and competitive, reactive banter galore
-
-## Features, Improved
 - **[Modern Activity Detection](https://github.com/Zhaumbie/Modern-Activity-Detection-for-Just-Natsuki/):** modernizes and widely upgrades Natsuki's recognized apps/programs/websites, including fixing some vanilla typos and errors—and re-enables the entire feature for macOS (finally!)
 - **[Music Playlists](https://github.com/Zhaumbie/Music-Playlists-for-Just-Natsuki):** because looping ONE song is ***so*** 2017
 
@@ -28,7 +26,7 @@ This is the public compilation of all my unofficial submods (and their repos) fo
 - **[Fix macOS Log](https://github.com/Zhaumbie/Fix-Broken-Log-macOS-for-Just-Natsuki):** no longer must we macOS users fly totally blind on the affinity system
 - **[Fix Special Characters](https://github.com/Zhaumbie/Fix-Special-Characters-for-Just-Natsuki):** repairing busted characters in custom music tracks, like those damn hyphens!
 - **[JN Unofficial Patch](https://github.com/Zhaumbie/Just-Natsuki-Unofficial-Patch/):** bug fix patch repairing Issues raised on the official GitHub while the devs are MIA
-- **Persistent Plus (In Progress):** safeguarding persistent bloat from unused Ren'Py record book-keeping
+- **Persistent Plus (In Progress):** safeguarding persistent bloat from Ren'Py record bookkeeping that JN ignores
 - **[Bonus: Expression Previewer (for submodders)](https://zhaumbie.github.io/Expression-Previewer-for-Just-Natsuki/):** adds shuffle functionality to the official JN Expression Previewer
 ___
 ## Latest Updates
