@@ -1,6 +1,10 @@
 # Zhaumbie's Unofficial Submods for Just Natsuki
 This is the public compilation of all my unofficial submods (and their repos) for the DDLC mod [Just Natsuki](https://justnatsuki.club/).
 
+<p align="center">
+  <img src="media/Zhaumbies-Unofficial-JN-Submods.png"  alt="Header image of Natsuki wearing Satchely's Winter Outfit, smiling at the camera with her Ren'Py For Dummies book in her hands" width="100%">
+</p>
+
 > **Personal Note:** Every submod I write is designed to complement the official release, not undermine it or dismiss its features. I'm outspoken in my respect for the developers and their vision and prioritize content I believe they'd build if only they had the time.
 > 
 > Always always [always back up your persistent file](https://github.com/Just-Natsuki-Team/NatsukiModDev/wiki/04:-FAQ#can-i-back-up-my-save-data--how-do-i-find-my-persistent), and don't bother the JN Team for submod tech support—bother me!
