@@ -33,7 +33,7 @@ This is the public compilation of all my unofficial submods (and their repos) fo
 ___
 ## Latest Updates
 
-- 2026-12-21: (Submod Week, 1) Music Playlists v2
+- 2026-12-21: (Submod Week, 1) Music Playlists v2 (12/22 note: hotfix added)
 - 2026-11-29: Custom Classrooms v1
 - 2026-11-24: Fix Special Characters v1
 - 2026-11-10: JNiversary v1
