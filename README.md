@@ -28,11 +28,12 @@ This is the public compilation of all my unofficial submods (and their repos) fo
 - **[Fix macOS Log](https://github.com/Zhaumbie/Fix-Broken-Log-macOS-for-Just-Natsuki):** no longer must we macOS users fly totally blind on the affinity system
 - **[Fix Special Characters](https://github.com/Zhaumbie/Fix-Special-Characters-for-Just-Natsuki):** repairing busted characters in custom music tracks, like those damn hyphens!
 - **[JN Unofficial Patch](https://github.com/Zhaumbie/Just-Natsuki-Unofficial-Patch/):** bug fix patch repairing Issues raised on the official GitHub while the devs are MIA
-- **Persistent Plus (In Progress):** safeguarding persistent bloat from Ren'Py record bookkeeping that JN ignores
+- **[Persistent Plus!](https://github.com/Zhaumbie/Persistent-Plus-for-Just-Natsuki):** safeguarding persistent bloat from Ren'Py record bookkeeping that JN ignores
 - **[Bonus: Expression Previewer (for submodders)](https://zhaumbie.github.io/Expression-Previewer-for-Just-Natsuki/):** adds shuffle functionality to the official JN Expression Previewer
 ___
 ## Latest Updates
 
+- 2026-12-22: (Submod Week, 2) Persistent Plus!
 - 2026-12-21: (Submod Week, 1) Music Playlists v2 (12/22 note: hotfix added)
 - 2026-11-29: Custom Classrooms v1
 - 2026-11-24: Fix Special Characters v1
