@@ -35,7 +35,7 @@ ___
 - 2026-12-23: (Submod Week, 3) No More Amnesia v3
 - 2026-12-22: (Submod Week, 2) Persistent Plus!
 - 2026-12-21: (Submod Week, 1) Music Playlists v2 (12/22 note: hotfix added)
-- 2026-11-29: Custom Classrooms v1
+- 2026-11-29: Custom Classrooms v1 (2026-12-24 note: updated to v1.01)
 - 2026-11-24: Fix Special Characters v1
 - 2026-11-10: JNiversary v1
 - 2026-07-31: Ichi v1.3 – Even Better Banter
