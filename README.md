@@ -32,7 +32,7 @@ This is the public compilation of all my unofficial submods (and their repos) fo
 - **[Bonus: Expression Previewer (for submodders)](https://zhaumbie.github.io/Expression-Previewer-for-Just-Natsuki/):** adds shuffle functionality to the official JN Expression Previewer
 ___
 ## Latest Updates
-
+- 2026-12-23: (Submod Week, 3) No More Amnesia v3
 - 2026-12-22: (Submod Week, 2) Persistent Plus!
 - 2026-12-21: (Submod Week, 1) Music Playlists v2 (12/22 note: hotfix added)
 - 2026-11-29: Custom Classrooms v1
