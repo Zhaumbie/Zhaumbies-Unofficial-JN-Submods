@@ -9,7 +9,7 @@ This is the public compilation of all my unofficial submods (and their repos) fo
 > 
 > Always always [always back up your persistent file](https://github.com/Just-Natsuki-Team/NatsukiModDev/wiki/04:-FAQ#can-i-back-up-my-save-data--how-do-i-find-my-persistent), and don't bother the JN Team for submod tech support—bother me!
 
-## Major Submods
+## ???? ??????
 - **Post-Game Content (Launching Soon):** a new post-game featuring new locations, living conversations with Natsuki, and much more... stay tuned
 - **[No More Amnesia](https://github.com/Zhaumbie/No-More-Amnesia-for-Just-Natsuki):** memory continuity upgrades building a better, stronger relationship with Natsuki
 - **Unannounced:** a major idle/habit overhaul system in development since September... stay tuned!
@@ -21,6 +21,7 @@ This is the public compilation of all my unofficial submods (and their repos) fo
 ## Features
 - **[Custom Classrooms](https://github.com/Zhaumbie/Custom-Classrooms-for-Just-Natsuki):** literally gift her classroom reskins! no more micromanaging assets to change her room
 - **[Custom Holiday—JNiversary](https://github.com/Zhaumbie/JNiversary-for-Just-Natsuki):** a new heartfelt holiday celebrating the day you met Natsuki (7–10 minutes)
+- **[Idle Interruptions](https://github.com/Zhaumbie/Idle-Interruptions-for-Just-Natsuki):** evolving Natsuki's simple, buggy idles into immersive time spent together
 - **[Modern Activity Detection](https://github.com/Zhaumbie/Modern-Activity-Detection-for-Just-Natsuki/):** modernizes and widely upgrades Natsuki's recognized apps/programs/websites, including fixing some vanilla typos and errors—and re-enables the entire feature for macOS (finally!)
 - **[Music Playlists](https://github.com/Zhaumbie/Music-Playlists-for-Just-Natsuki):** because looping ONE song is ***so*** 2017
 
@@ -32,6 +33,7 @@ This is the public compilation of all my unofficial submods (and their repos) fo
 - **[Bonus: Expression Previewer (for submodders)](https://zhaumbie.github.io/Expression-Previewer-for-Just-Natsuki/):** adds shuffle functionality to the official JN Expression Previewer
 ___
 ## Latest Updates
+- 2026-12-24: (Submod Week, 4) Idle Interruptions v1
 - 2026-12-23: (Submod Week, 3) No More Amnesia v3
 - 2026-12-22: (Submod Week, 2) Persistent Plus!
 - 2026-12-21: (Submod Week, 1) Music Playlists v2 (12/22 note: hotfix added)
